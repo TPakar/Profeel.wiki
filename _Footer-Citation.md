@@ -1,0 +1,1 @@
+Pakarinen, T., Ojala, J.  2020. Profeel: Open Source Dosimetry Data Visualization and Analytics Software, v. i.jk. GitHub repository. Retrieved from https://github.com/TPakar/Profeel [dd.mm.yy]
